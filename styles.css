@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f8fa;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #24292f;
+    color: #fff;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+main {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 6px 24px rgba(60,60,60,0.10);
+    text-align: center;
+}
+
+.cool-btn {
+    background: #2ea44f;
+    color: #fff;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.cool-btn:hover {
+    background: #22863a;
+}
